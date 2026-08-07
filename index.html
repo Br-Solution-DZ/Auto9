@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="site_title">Auto Prestige — Showroom Automobile</title>
+  <meta name="description" content="Showroom automobile premium en Algérie. Véhicules neufs et occasions, financement, entretien.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-icon">
+          <svg viewBox="0 0 64 32" width="34" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 20 L12 12 C14 9 17 8 21 8 L38 8 C43 8 47 10 51 14 L56 18 C58 19 58 22 56 22 L6 22 C4 22 4 21 6 20 Z"/>
+            <path d="M18 8 L22 14 L40 14 L38 8"/>
+            <circle cx="18" cy="24" r="4"/>
+            <circle cx="46" cy="24" r="4"/>
+            <path d="M22 24 L42 24"/>
+          </svg>
+        </span>
+        <span data-i18n="brand">Auto Prestige</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero" data-i18n="nav_home">Accueil</a>
+        <a href="#shop" data-i18n="nav_shop">Boutique</a>
+        <a href="#services" data-i18n="nav_services">Services</a>
+        <a href="#gallery" data-i18n="nav_gallery">Galerie</a>
+        <a href="#testimonials" data-i18n="nav_reviews">Avis</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" aria-label="Changer de langue">عربي</button>
+        <button class="cart-btn" id="cartBtn" aria-label="Panier">
+          🛒 <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <video class="hero-video" autoplay muted loop playsinline poster="">
+      <source src="hero-video.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <span class="hero-badge reveal" data-i18n="hero_badge">Showroom N°1 en Algérie</span>
+      <h1 class="reveal" data-i18n="hero_title">Trouvez la voiture de vos rêves</h1>
+      <p class="reveal" data-i18n="hero_sub">Véhicules neufs & occasions premium, financement flexible, garantie et service après-vente de confiance.</p>
+      <div class="hero-cta reveal">
+        <a href="#shop" class="btn btn-primary" data-i18n="hero_cta1">Voir les véhicules</a>
+        <a class="btn btn-whatsapp" id="heroWhats" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3z"/></svg>
+          <span data-i18n="hero_cta2">WhatsApp direct</span>
+        </a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat"><strong data-count="500">0</strong><span data-i18n="stat1">Véhicules vendus</span></div>
+        <div class="stat"><strong data-count="12">0</strong><span data-i18n="stat2">Ans d'expérience</span></div>
+        <div class="stat"><strong data-count="98">0</strong><span data-i18n="stat3">% Clients satisfaits</span></div>
+      </div>
+    </div>
+    <a href="#shop" class="scroll-down" aria-label="Défiler">⌄</a>
+  </section>
+
+  <!-- ===== BOUTIQUE ===== -->
+  <section class="section" id="shop">
+    <div class="container">
+      <h2 class="section-title reveal" data-i18n="shop_title">Notre Boutique</h2>
+      <p class="section-sub reveal" data-i18n="shop_sub">Sélection de véhicules disponibles au showroom</p>
+      <div class="filters reveal" id="filters">
+        <button class="filter-btn active" data-filter="all" data-i18n="f_all">Tous</button>
+        <button class="filter-btn" data-filter="suv" data-i18n="f_suv">SUV</button>
+        <button class="filter-btn" data-filter="berline" data-i18n="f_berline">Berline</button>
+        <button class="filter-btn" data-filter="citadine" data-i18n="f_city">Citadine</button>
+        <button class="filter-btn" data-filter="utilitaire" data-i18n="f_util">Utilitaire</button>
+      </div>
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== PARALLAX BANNER ===== -->
+  <section class="parallax-banner">
+    <div class="parallax-inner container">
+      <h2 class="reveal" data-i18n="pb_title">Reprise de votre ancien véhicule</h2>
+      <p class="reveal" data-i18n="pb_sub">Estimation gratuite en 24h et financement jusqu'à 60 mois.</p>
+      <a class="btn btn-primary reveal" id="pbWhats" target="_blank" rel="noopener" data-i18n="pb_cta">Demander une estimation</a>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <h2 class="section-title reveal" data-i18n="srv_title">Nos Services</h2>
+      <p class="section-sub reveal" data-i18n="srv_sub">Un accompagnement complet avant, pendant et après l'achat</p>
+      <div class="services-grid">
+        <div class="service-card reveal"><div class="service-icon">🚘</div><h3 data-i18n="srv1_t">Vente neuf & occasion</h3><p data-i18n="srv1_d">Large choix de véhicules contrôlés et garantis, toutes marques.</p></div>
+        <div class="service-card reveal"><div class="service-icon">💳</div><h3 data-i18n="srv2_t">Financement & crédit</h3><p data-i18n="srv2_d">Solutions de paiement flexibles et dossiers de crédit accompagnés.</p></div>
+        <div class="service-card reveal"><div class="service-icon">🔧</div><h3 data-i18n="srv3_t">Entretien & SAV</h3><p data-i18n="srv3_d">Atelier agréé, pièces d'origine et garantie constructeur.</p></div>
+        <div class="service-card reveal"><div class="service-icon">🔄</div><h3 data-i18n="srv4_t">Reprise véhicule</h3><p data-i18n="srv4_d">Estimation gratuite et reprise de votre ancienne voiture.</p></div>
+        <div class="service-card reveal"><div class="service-icon">📋</div><h3 data-i18n="srv5_t">Carte grise & assurance</h3><p data-i18n="srv5_d">Gestion complète des démarches administratives.</p></div>
+        <div class="service-card reveal"><div class="service-icon">🚚</div><h3 data-i18n="srv6_t">Livraison à domicile</h3><p data-i18n="srv6_d">Livraison de votre véhicule partout en Algérie.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALERIE ===== -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <h2 class="section-title reveal" data-i18n="gal_title">Galerie Photos</h2>
+      <p class="section-sub reveal" data-i18n="gal_sub">Découvrez notre showroom en images</p>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lbClose">✕</button>
+    <button class="lightbox-prev" id="lbPrev">‹</button>
+    <img id="lbImg" src="" alt="">
+    <button class="lightbox-next" id="lbNext">›</button>
+  </div>
+
+  <!-- ===== TÉMOIGNAGES ===== -->
+  <section class="section section-alt" id="testimonials">
+    <div class="container">
+      <h2 class="section-title reveal" data-i18n="tst_title">Avis de nos clients</h2>
+      <p class="section-sub reveal" data-i18n="tst_sub">Ils nous font confiance</p>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p data-i18n="tst1_p">"Service impeccable, j'ai acheté mon SUV en 48h avec un financement rapide. Je recommande vivement."</p>
+          <div class="tst-author"><strong>Karim B.</strong><span data-i18n="tst1_l">Alger</span></div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p data-i18n="tst2_p">"Équipe professionnelle et honnête. La reprise de mon ancienne voiture s'est faite au meilleur prix."</p>
+          <div class="tst-author"><strong>Amina S.</strong><span data-i18n="tst2_l">Oran</span></div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★☆</div>
+          <p data-i18n="tst3_p">"Très bon accueil, véhicule conforme à la description et livré à domicile. Merci !"</p>
+          <div class="tst-author"><strong>Yacine M.</strong><span data-i18n="tst3_l">Constantine</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT / MAP / HORAIRES ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal" data-i18n="ct_title">Nous trouver</h2>
+      <p class="section-sub reveal" data-i18n="ct_sub">Visitez notre showroom ou contactez-nous directement</p>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="open-badge" id="openBadge">…</div>
+          <div class="info-item"><span>📍</span><p data-i18n="ct_addr">Rue des Frères Bouadou, Bir Mourad Raïs, Alger, Algérie</p></div>
+          <div class="info-item"><span>📞</span><p dir="ltr">+213 555 12 34 56</p></div>
+          <div class="info-item"><span>✉️</span><p>contact@autoprestige.dz</p></div>
+          <div class="hours">
+            <h3 data-i18n="hours_title">Horaires d'ouverture</h3>
+            <ul id="hoursList"></ul>
+          </div>
+          <a class="btn btn-whatsapp" id="ctWhats" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3z"/></svg>
+            <span data-i18n="ct_whats">Discuter sur WhatsApp</span>
+          </a>
+        </div>
+        <div class="map-wrapper reveal">
+          <iframe
+            src="https://www.google.com/maps?q=Bir+Mourad+Rais,+Alger,+Alg%C3%A9rie&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="Localisation du showroom"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#hero" class="logo footer-logo">
+          <span class="logo-icon">
+            <svg viewBox="0 0 64 32" width="34" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 20 L12 12 C14 9 17 8 21 8 L38 8 C43 8 47 10 51 14 L56 18 C58 19 58 22 56 22 L6 22 C4 22 4 21 6 20 Z"/>
+              <path d="M18 8 L22 14 L40 14 L38 8"/>
+              <circle cx="18" cy="24" r="4"/>
+              <circle cx="46" cy="24" r="4"/>
+              <path d="M22 24 L42 24"/>
+            </svg>
+          </span>
+          <span data-i18n="brand">Auto Prestige</span>
+        </a>
+        <p data-i18n="ft_about">Votre partenaire automobile de confiance en Algérie depuis 2013.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="#" aria-label="TikTok">♪</a>
+          <a href="#" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div>
+        <h4 data-i18n="ft_links">Liens rapides</h4>
+        <ul class="footer-links">
+          <li><a href="#shop" data-i18n="nav_shop">Boutique</a></li>
+          <li><a href="#services" data-i18n="nav_services">Services</a></li>
+          <li><a href="#gallery" data-i18n="nav_gallery">Galerie</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="ft_legal">Mentions légales</h4>
+        <ul class="footer-legal">
+          <li>RC : 16/00-1234567</li>
+          <li>NIF : 000012345678901</li>
+          <li>NIS : 000012345678901</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> <span data-i18n="brand">Auto Prestige</span> — <span data-i18n="ft_rights">Tous droits réservés.</span></p>
+    </div>
+  </footer>
+
+  <!-- ===== PANIER (drawer) ===== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3 data-i18n="cart_title">Votre panier</h3>
+      <button id="cartClose" aria-label="Fermer">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total"><span data-i18n="cart_total">Total</span><strong id="cartTotal">0 DA</strong></div>
+      <a class="btn btn-whatsapp btn-block" id="cartWhats" target="_blank" rel="noopener" data-i18n="cart_order">Commander via WhatsApp</a>
+      <button class="btn btn-ghost btn-block" id="cartClear" data-i18n="cart_clear">Vider le panier</button>
+    </div>
+  </aside>
+
+  <!-- Bouton WhatsApp flottant -->
+  <a class="whats-float" id="floatWhats" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
